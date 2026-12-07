@@ -1,5 +1,5 @@
 vim.g.mapleader = " "
--- vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
+vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
 
 -- move visual selection (like alt in vscode)
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
@@ -39,6 +39,7 @@ vim.api.nvim_create_autocmd("FileType", {
 		vim.api.nvim_command("setlocal buftype=nofile")
 		vim.api.nvim_command("setlocal bufhidden=wipe")
 		vim.keymap.set("n", "e", "<RETURN>", { remap = true, silent = true, buffer = true })
+		vim.keymap.set("n", "r", "-", { remap = true, silent = true, buffer = true })
 		vim.keymap.set("n", "<C-j>", "mf j", { remap = true, silent = true, buffer = true })
 		vim.keymap.set("n", "<C-k>", "mf k", { remap = true, silent = true, buffer = true })
 	end,
